@@ -13,7 +13,7 @@ function Cake(props) {
 
 // export default Cake;
 const mapStateToProps = (state) => {
-  return { numOfCakes: state.numOfCakes };
+  return { numOfCakes: state.cake.numOfCakes };
 };
 const mapDispatchToProps = (dispatch) => {
   return { buyCake: () => dispatch(buyCake()) };
